@@ -1126,7 +1126,7 @@ footer .content p {
   color: #ddd6ff;
 }
 
-.divider {
+footer .line {
   height: 1px;
   margin-block: 25px;
   background-color: color-mix(in oklab, white 10%, transparent);
@@ -1137,11 +1137,26 @@ footer ul li a {
   text-decoration: none;
   border-radius: 10px;
   color: white;
+  transition: all 0.2s;
+}
+
+footer ul li{
+   transition: all 0.2s;
 }
 
 footer .last-content p {
   color: #c4b4ff;
   font-size: 14px;
 }
+
+footer ul li a:hover{
+  background-color: var(--main-color);
+}
+
+footer ul li:hover{
+  transform: scale(1.2);
+}
+
+
 
 /***** End Footer section *****/
